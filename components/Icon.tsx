@@ -1,0 +1,45 @@
+import React from 'react';
+import { 
+  LayoutDashboard, 
+  FileText, 
+  Search, 
+  Tag, 
+  ShieldCheck, 
+  Settings, 
+  Menu, 
+  X, 
+  BarChart2, 
+  Type, 
+  Code,
+  LogOut,
+  User,
+  Moon,
+  Sun,
+  CheckCircle,
+  AlertTriangle,
+  Copy,
+  RefreshCw
+} from 'lucide-react';
+
+export const Icons = {
+  Dashboard: LayoutDashboard,
+  Rewriter: FileText,
+  Keywords: Search,
+  Meta: Tag,
+  Plagiarism: ShieldCheck,
+  WordCount: BarChart2,
+  Robots: Code,
+  Code: Code,
+  Settings: Settings,
+  Menu: Menu,
+  Close: X,
+  Text: Type,
+  Logout: LogOut,
+  User: User,
+  Moon: Moon,
+  Sun: Sun,
+  Check: CheckCircle,
+  Alert: AlertTriangle,
+  Copy: Copy,
+  Refresh: RefreshCw
+};
